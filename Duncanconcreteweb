@@ -1,0 +1,728 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Duncan Concrete LLC | Concrete & Excavation Services</title>
+
+    <!-- Bootstrap -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700;800&display=swap" rel="stylesheet">
+
+    <!-- CSS -->
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<!-- Navigation -->
+
+<nav class="navbar navbar-expand-lg navbar-dark bg-dark shadow fixed-top">
+
+<div class="container">
+
+<a class="navbar-brand fw-bold" href="#">
+DUNCAN CONCRETE LLC
+</a>
+
+<button class="navbar-toggler" data-bs-toggle="collapse" data-bs-target="#navbar">
+
+<span class="navbar-toggler-icon"></span>
+
+</button>
+
+<div class="collapse navbar-collapse" id="navbar">
+
+<ul class="navbar-nav ms-auto">
+
+<li class="nav-item"><a class="nav-link" href="#about">About</a></li>
+
+<li class="nav-item"><a class="nav-link" href="#services">Services</a></li>
+
+<li class="nav-item"><a class="nav-link" href="#gallery">Gallery</a></li>
+
+<li class="nav-item"><a class="nav-link" href="#contact">Contact</a></li>
+
+</ul>
+
+</div>
+
+</div>
+
+</nav>
+
+
+<!-- HERO SECTION -->
+
+<section class="hero">
+
+<div class="overlay"></div>
+
+<div class="container hero-content">
+
+<h1>Quality Concrete Built to Last</h1>
+
+<p>
+Professional Concrete & Excavation Services
+Serving Northwest Ohio
+</p>
+
+<a href="#contact" class="btn btn-warning btn-lg">
+Request Free Estimate
+</a>
+
+</div>
+
+</section>
+
+
+<!-- ABOUT -->
+
+<section id="about" class="py-5">
+
+<div class="container">
+
+<div class="row align-items-center">
+
+<div class="col-lg-6">
+
+<img src="images/about.jpg" class="img-fluid rounded shadow">
+
+</div>
+
+<div class="col-lg-6">
+
+<h2>About Duncan Concrete LLC</h2>
+
+<p>
+
+At Duncan Concrete LLC, we believe quality starts long before the concrete is poured.
+
+We take pride in honest communication, dependable workmanship, and attention to every detail. Whether we're installing a driveway, building a patio, excavating a site, or replacing old concrete, we treat every project as if it were our own.
+
+Our goal is simple...
+
+Deliver quality work that lasts for years while providing every customer with an outstanding experience.
+
+</p>
+
+</div>
+
+</div>
+
+</div>
+
+</section>
+
+
+<!-- CORE VALUES -->
+
+<section class="bg-light py-5">
+
+<div class="container text-center">
+
+<h2 class="mb-5">Our Core Values</h2>
+
+<div class="row">
+
+<div class="col-md-3">
+
+<h4>Integrity</h4>
+
+<p>
+We do what we say we'll do.
+</p>
+
+</div>
+
+<div class="col-md-3">
+
+<h4>Quality</h4>
+
+<p>
+Every project is completed with precision.
+</p>
+
+</div>
+
+<div class="col-md-3">
+
+<h4>Reliability</h4>
+
+<p>
+We show up on time and communicate throughout the project.
+</p>
+
+</div>
+
+<div class="col-md-3">
+
+<h4>Respect</h4>
+
+<p>
+Your home is treated like it's our own.
+</p>
+
+</div>
+
+</div>
+
+</div>
+
+</section>
+
+
+<!-- SERVICES -->
+
+<section id="services" class="py-5">
+
+<div class="container">
+
+<h2 class="text-center mb-5">
+
+Our Services
+
+</h2>
+
+<div class="row g-4">
+
+<div class="col-md-4">
+
+<div class="card shadow h-100">
+
+<img src="images/driveway.jpg" class="card-img-top">
+
+<div class="card-body">
+
+<h4>Concrete Driveways</h4>
+
+<p>Durable driveways built to last.</p>
+
+</div>
+
+</div>
+
+</div>
+
+
+<div class="col-md-4">
+
+<div class="card shadow h-100">
+
+<img src="images/patio.jpg" class="card-img-top">
+
+<div class="card-body">
+
+<h4>Patios</h4>
+
+<p>Beautiful outdoor living spaces.</p>
+
+</div>
+
+</div>
+
+</div>
+
+
+<div class="col-md-4">
+
+<div class="card shadow h-100">
+
+<img src="images/excavation.jpg" class="card-img-top">
+
+<div class="card-body">
+
+<h4>Excavation</h4>
+
+<p>Site prep, grading and demolition.</p>
+
+</div>
+
+</div>
+
+</div>
+
+</div>
+
+</div>
+
+</section>
+<!-- WHY CHOOSE US -->
+
+<section class="why-us py-5">
+
+    <div class="container">
+
+        <div class="text-center mb-5">
+            <h2>Why Choose Duncan Concrete LLC?</h2>
+            <p class="lead">
+                We don't just pour concrete—we build projects that add value and stand the test of time.
+            </p>
+        </div>
+
+        <div class="row align-items-center">
+
+            <div class="col-lg-6">
+
+                <img src="images/crew-working.jpg"
+                     class="img-fluid rounded shadow"
+                     alt="Duncan Concrete Crew">
+
+            </div>
+
+            <div class="col-lg-6">
+
+                <div class="mb-4">
+
+                    <h4>✔ Quality Craftsmanship</h4>
+
+                    <p>
+                        Every project starts with proper preparation and ends with a finish
+                        we're proud to put our name on.
+                    </p>
+
+                </div>
+
+                <div class="mb-4">
+
+                    <h4>✔ Honest Communication</h4>
+
+                    <p>
+                        We keep you informed from the estimate through project completion.
+                        No surprises, just straightforward service.
+                    </p>
+
+                </div>
+
+                <div class="mb-4">
+
+                    <h4>✔ Dependable Service</h4>
+
+                    <p>
+                        We arrive on time, work efficiently, and leave your property clean
+                        when the job is complete.
+                    </p>
+
+                </div>
+
+                <div class="mb-4">
+
+                    <h4>✔ Customer Satisfaction</h4>
+
+                    <p>
+                        Your satisfaction is our highest priority. We stand behind every
+                        project because our reputation is built one customer at a time.
+                    </p>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- PHOTO GALLERY -->
+
+<section id="gallery" class="py-5 bg-light">
+
+    <div class="container">
+
+        <div class="text-center mb-5">
+
+            <h2>Our Recent Projects</h2>
+
+            <p class="lead">
+                Browse a few of our completed concrete and excavation projects.
+            </p>
+
+        </div>
+
+        <div class="row g-4">
+
+            <div class="col-md-4">
+                <img src="images/gallery1.jpg"
+                     class="img-fluid rounded shadow gallery-img"
+                     alt="Concrete Driveway">
+            </div>
+
+            <div class="col-md-4">
+                <img src="images/gallery2.jpg"
+                     class="img-fluid rounded shadow gallery-img"
+                     alt="Concrete Patio">
+            </div>
+
+            <div class="col-md-4">
+                <img src="images/gallery3.jpg"
+                     class="img-fluid rounded shadow gallery-img"
+                     alt="Excavation Project">
+            </div>
+
+            <div class="col-md-4">
+                <img src="images/gallery4.jpg"
+                     class="img-fluid rounded shadow gallery-img"
+                     alt="Sidewalk">
+            </div>
+
+            <div class="col-md-4">
+                <img src="images/gallery5.jpg"
+                     class="img-fluid rounded shadow gallery-img"
+                     alt="Garage Floor">
+            </div>
+
+            <div class="col-md-4">
+                <img src="images/gallery6.jpg"
+                     class="img-fluid rounded shadow gallery-img"
+                     alt="Foundation">
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- CALL TO ACTION -->
+
+<section class="cta-section text-white">
+
+    <div class="container text-center">
+
+        <h2>Ready to Start Your Project?</h2>
+
+        <p class="lead mb-4">
+            Whether it's a driveway, patio, foundation, excavation, or demolition project,
+            we're ready to help.
+        </p>
+
+        <a href="#contact" class="btn btn-warning btn-lg px-5">
+            Get Your Free Estimate
+        </a>
+
+    </div>
+
+</section>
+<!-- ==========================
+     TESTIMONIALS
+========================== -->
+
+<section class="py-5">
+
+    <div class="container">
+
+        <div class="text-center mb-5">
+            <h2>What Our Customers Say</h2>
+            <p class="lead">
+                Building trust one project at a time.
+            </p>
+        </div>
+
+        <div id="testimonialCarousel" class="carousel slide" data-bs-ride="carousel">
+
+            <div class="carousel-inner">
+
+                <div class="carousel-item active">
+
+                    <div class="card shadow border-0 p-4 text-center">
+
+                        <h4>★★★★★</h4>
+
+                        <p class="lead">
+                            "Duncan Concrete did an outstanding job on our new driveway.
+                            Great communication and quality work from start to finish."
+                        </p>
+
+                        <strong>- Happy Customer</strong>
+
+                    </div>
+
+                </div>
+
+                <div class="carousel-item">
+
+                    <div class="card shadow border-0 p-4 text-center">
+
+                        <h4>★★★★★</h4>
+
+                        <p class="lead">
+                            "Professional, reliable, and they left our property spotless.
+                            We highly recommend them."
+                        </p>
+
+                        <strong>- Homeowner</strong>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- ==========================
+     CONTACT
+========================== -->
+
+<section id="contact" class="contact-section py-5">
+
+<div class="container">
+
+<div class="row">
+
+<div class="col-lg-6">
+
+<h2>Request Your Free Estimate</h2>
+
+<p>
+Tell us about your project and we'll get back to you as soon as possible.
+</p>
+
+<form>
+
+<div class="mb-3">
+
+<input
+type="text"
+class="form-control"
+placeholder="Full Name">
+
+</div>
+
+<div class="mb-3">
+
+<input
+type="email"
+class="form-control"
+placeholder="Email Address">
+
+</div>
+
+<div class="mb-3">
+
+<input
+type="tel"
+class="form-control"
+placeholder="Phone Number">
+
+</div>
+
+<div class="mb-3">
+
+<textarea
+class="form-control"
+rows="6"
+placeholder="Tell us about your project..."></textarea>
+
+</div>
+
+<button class="btn btn-warning btn-lg w-100">
+
+Request Estimate
+
+</button>
+
+</form>
+
+</div>
+
+
+
+<div class="col-lg-6">
+
+<h2>Contact Information</h2>
+
+<hr>
+
+<h5>📞 Phone</h5>
+
+<p>(419) XXX-XXXX</p>
+
+<h5>📧 Email</h5>
+
+<p>your@email.com</p>
+
+<h5>📍 Service Area</h5>
+
+<p>
+
+Serving Northwest Ohio
+
+Wauseon
+
+Delta
+
+Archbold
+
+Napoleon
+
+Swanton
+
+Perrysburg
+
+Toledo
+
+and surrounding communities.
+
+</p>
+
+<hr>
+
+<a href="tel:+1419XXXXXXXX"
+class="btn btn-dark btn-lg mb-3">
+
+Call Now
+
+</a>
+
+<a href="https://facebook.com/"
+class="btn btn-primary btn-lg">
+
+Visit Our Facebook
+
+</a>
+
+</div>
+
+</div>
+
+</div>
+
+</section>
+
+
+
+<!-- ==========================
+     GOOGLE MAP
+========================== -->
+
+<section>
+
+<iframe
+src="https://www.google.com/maps?q=Wauseon,Ohio&output=embed"
+width="100%"
+height="450"
+style="border:0;"
+loading="lazy">
+
+</iframe>
+
+</section>
+
+
+
+<!-- ==========================
+     FOOTER
+========================== -->
+
+<footer class="bg-dark text-white py-5">
+
+<div class="container">
+
+<div class="row">
+
+<div class="col-lg-4">
+
+<h3>Duncan Concrete LLC</h3>
+
+<p>
+
+Professional Concrete &
+Excavation Services
+
+Serving Northwest Ohio
+
+</p>
+
+</div>
+
+
+
+<div class="col-lg-4">
+
+<h4>Our Services</h4>
+
+<ul class="list-unstyled">
+
+<li>Concrete Driveways</li>
+
+<li>Patios</li>
+
+<li>Sidewalks</li>
+
+<li>Garage Floors</li>
+
+<li>Foundations</li>
+
+<li>Excavation</li>
+
+<li>Demolition</li>
+
+<li>Stone Driveways</li>
+
+</ul>
+
+</div>
+
+
+
+<div class="col-lg-4">
+
+<h4>Business Hours</h4>
+
+<p>
+
+Monday - Friday
+
+7:00 AM - 5:00 PM
+
+</p>
+
+<p>
+
+Saturday
+
+By Appointment
+
+</p>
+
+</div>
+
+</div>
+
+<hr>
+
+<div class="text-center">
+
+<p>
+
+© 2026 Duncan Concrete LLC
+
+All Rights Reserved.
+
+</p>
+
+</div>
+
+</div>
+
+</footer>
+
+
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+
+<script src="script.js"></script>
+
+</body>
+</html>
