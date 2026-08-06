@@ -1,0 +1,210 @@
+// ===============================
+// Duncan Concrete LLC
+// script.js
+// ===============================
+
+document.addEventListener("DOMContentLoaded", function () {
+
+    // Fade-in animation
+    const fadeElements = document.querySelectorAll("section, .card");
+
+    const observer = new IntersectionObserver((entries) => {
+        entries.forEach(entry => {
+            if(entry.isIntersecting){
+                entry.target.classList.add("fade-up");
+                entry.target.classList.add("show");
+            }
+        });
+    }, {
+        threshold:0.15
+    });
+
+    fadeElements.forEach(element=>{
+        element.classList.add("fade-up");
+        observer.observe(element);
+    });
+
+    // Navbar background on scroll
+    const navbar = document.querySelector(".navbar");
+
+    window.addEventListener("scroll", () => {
+
+        if(window.scrollY > 80){
+
+            navbar.style.background = "#111";
+
+            navbar.style.boxShadow = "0 5px 20px rgba(0,0,0,.25)";
+
+        }else{
+
+            navbar.style.background = "#111";
+
+            navbar.style.boxShadow = "none";
+
+        }
+
+    });
+
+    // Smooth scrolling
+    document.querySelectorAll('a[href^="#"]').forEach(anchor=>{
+
+        anchor.addEventListener("click",function(e){
+
+            e.preventDefault();
+
+            document.querySelector(this.getAttribute("href")).scrollIntoView({
+
+                behavior:"smooth"
+
+            });
+
+        });
+
+    });
+
+});
+
+
+// ===============================
+// BACK TO TOP BUTTON
+// ===============================
+
+const topButton = document.createElement("button");
+
+topButton.innerHTML = "↑";
+
+topButton.id = "topButton";
+
+document.body.appendChild(topButton);
+
+topButton.style.position = "fixed";
+topButton.style.right = "25px";
+topButton.style.bottom = "25px";
+topButton.style.width = "55px";
+topButton.style.height = "55px";
+topButton.style.borderRadius = "50%";
+topButton.style.border = "none";
+topButton.style.background = "#ff8c00";
+topButton.style.color = "white";
+topButton.style.fontSize = "24px";
+topButton.style.cursor = "pointer";
+topButton.style.display = "none";
+topButton.style.zIndex = "9999";
+topButton.style.boxShadow = "0 10px 20px rgba(0,0,0,.3)";
+
+window.addEventListener("scroll",()=>{
+
+    if(window.scrollY > 400){
+
+        topButton.style.display="block";
+
+    }else{
+
+        topButton.style.display="none";
+
+    }
+
+});
+
+topButton.addEventListener("click",()=>{
+
+    window.scrollTo({
+
+        top:0,
+
+        behavior:"smooth"
+
+    });
+
+});
+
+
+// ===============================
+// IMAGE LIGHTBOX
+// ===============================
+
+const galleryImages = document.querySelectorAll(".gallery-img");
+
+galleryImages.forEach(image=>{
+
+    image.addEventListener("click",()=>{
+
+        const overlay = document.createElement("div");
+
+        overlay.style.position="fixed";
+        overlay.style.top="0";
+        overlay.style.left="0";
+        overlay.style.width="100%";
+        overlay.style.height="100%";
+        overlay.style.background="rgba(0,0,0,.9)";
+        overlay.style.display="flex";
+        overlay.style.justifyContent="center";
+        overlay.style.alignItems="center";
+        overlay.style.cursor="pointer";
+        overlay.style.zIndex="99999";
+
+        const img=document.createElement("img");
+
+        img.src=image.src;
+
+        img.style.maxWidth="90%";
+        img.style.maxHeight="90%";
+        img.style.borderRadius="10px";
+        img.style.boxShadow="0 20px 50px rgba(0,0,0,.5)";
+
+        overlay.appendChild(img);
+
+        document.body.appendChild(overlay);
+
+        overlay.addEventListener("click",()=>{
+
+            overlay.remove();
+
+        });
+
+    });
+
+});
+
+
+// ===============================
+// SIMPLE CONTACT FORM VALIDATION
+// ===============================
+
+const form = document.querySelector("form");
+
+if(form){
+
+    form.addEventListener("submit",(e)=>{
+
+        const inputs = form.querySelectorAll("input, textarea");
+
+        let valid = true;
+
+        inputs.forEach(input=>{
+
+            if(input.value.trim()===""){
+
+                valid = false;
+
+                input.style.border = "2px solid red";
+
+            }else{
+
+                input.style.border = "";
+
+            }
+
+        });
+
+        if(!valid){
+
+            e.preventDefault();
+
+            alert("Please complete all fields before submitting.");
+
+        }
+
+    });
+
+}
